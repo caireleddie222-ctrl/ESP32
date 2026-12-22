@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#f7f9fc"/>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#18263a}
+    .title{font-size:34px;font-weight:700}
+    .subtitle{font-size:17px;fill:#526170}
+    .box-title{font-size:22px;font-weight:700}
+    .small{font-size:15px}
+    .tiny{font-size:13px}
+    .pin{font-size:14px;font-weight:700}
+    .wire-blue{stroke:#1677d2;stroke-width:5;fill:none}
+    .wire-green{stroke:#16a34a;stroke-width:5;fill:none}
+    .wire-purple{stroke:#8b5cf6;stroke-width:5;fill:none}
+    .wire-red{stroke:#dc2626;stroke-width:6;fill:none}
+    .wire-black{stroke:#1f2937;stroke-width:5;fill:none}
+    .wire-orange{stroke:#f97316;stroke-width:5;fill:none}
+  </style>
+
+  <text x="55" y="52" class="title">ESP32-XXSR69 / Classic ESP32 4-Motor RC Car Wiring</text>
+  <text x="55" y="82" class="subtitle">Based on the GPIO constants in src/main.cpp • Confirm the physical board silkscreen/module pinout before wiring</text>
+
+  <!-- ESP32 board -->
+  <rect x="55" y="145" width="390" height="610" rx="18" fill="#243a5e" stroke="#15223a" stroke-width="5"/>
+  <rect x="105" y="120" width="290" height="48" rx="12" fill="#dfe7f3" stroke="#9aa9bf" stroke-width="3"/>
+  <text x="250" y="151" text-anchor="middle" font-size="19" font-weight="700">ESP32-XXSR69 / WROOM</text>
+  <rect x="135" y="180" width="230" height="230" rx="12" fill="#b6c4dc" opacity=".35"/>
+  <text x="250" y="295" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">ESP32</text>
+  <text x="250" y="326" text-anchor="middle" font-size="16" fill="#dbeafe">classic ESP32 DevKit</text>
+
+  <!-- left pins -->
+  <g fill="#e5edf8">
+    <circle cx="75" cy="205" r="7"/><circle cx="75" cy="245" r="7"/><circle cx="75" cy="285" r="7"/><circle cx="75" cy="325" r="7"/><circle cx="75" cy="365" r="7"/><circle cx="75" cy="405" r="7"/><circle cx="75" cy="445" r="7"/><circle cx="75" cy="485" r="7"/><circle cx="75" cy="525" r="7"/><circle cx="75" cy="565" r="7"/><circle cx="75" cy="605" r="7"/><circle cx="75" cy="645" r="7"/><circle cx="75" cy="685" r="7"/>
+  </g>
+  <g class="pin" fill="#fff">
+    <text x="88" y="210">VIN / 5V</text><text x="88" y="250">GND</text><text x="88" y="290">3V3</text>
+  </g>
+
+  <!-- right pins labels -->
+  <g fill="#e5edf8">
+    <circle cx="425" cy="205" r="7"/><circle cx="425" cy="245" r="7"/><circle cx="425" cy="285" r="7"/><circle cx="425" cy="325" r="7"/><circle cx="425" cy="365" r="7"/><circle cx="425" cy="405" r="7"/><circle cx="425" cy="445" r="7"/><circle cx="425" cy="485" r="7"/><circle cx="425" cy="525" r="7"/><circle cx="425" cy="565" r="7"/><circle cx="425" cy="605" r="7"/><circle cx="425" cy="645" r="7"/><circle cx="425" cy="685" r="7"/>
+  </g>
+  <g class="pin" fill="#fff" text-anchor="end">
+    <text x="412" y="210">GPIO23</text><text x="412" y="250">GPIO32</text><text x="412" y="290">GPIO33</text>
+    <text x="412" y="330">GPIO25</text><text x="412" y="370">GPIO26</text><text x="412" y="410">GPIO27</text>
+    <text x="412" y="450">GPIO17 TRIG</text><text x="412" y="490">GPIO18 ECHO</text>
+  </g>
+
+  <!-- code pin summary -->
+  <rect x="90" y="720" width="320" height="95" rx="10" fill="#fff" stroke="#9aa9bf"/>
+  <text x="250" y="748" text-anchor="middle" font-size="17" font-weight="700">Firmware pins</text>
+  <text x="250" y="775" text-anchor="middle" class="tiny">Motor: 25 ENA, 26 IN1, 27 IN2</text>
+  <text x="250" y="798" text-anchor="middle" class="tiny">Motor: 32 ENB, 33 IN3, 23 IN4 • Ultrasonic: 17/18</text>
+
+  <!-- L298N -->
+  <rect x="600" y="190" width="390" height="520" rx="18" fill="#bb4a45" stroke="#77302d" stroke-width="5"/>
+  <text x="795" y="230" text-anchor="middle" class="box-title" fill="#fff">L298N Dual H-Bridge</text>
+  <rect x="640" y="260" width="310" height="95" rx="8" fill="#d9dde5" stroke="#636b78"/>
+  <text x="795" y="302" text-anchor="middle" font-size="19" font-weight="700">HEATSINK / MODULE</text>
+  <text x="795" y="330" text-anchor="middle" class="small">OUT1 OUT2 = left motors</text>
+  <text x="795" y="350" text-anchor="middle" class="small">OUT3 OUT4 = right motors</text>
+  <g class="pin">
+    <text x="625" y="390" fill="#fff">ENA</text><text x="625" y="430" fill="#fff">IN1</text><text x="625" y="470" fill="#fff">IN2</text>
+    <text x="625" y="510" fill="#fff">IN3</text><text x="625" y="550" fill="#fff">IN4</text><text x="625" y="590" fill="#fff">ENB</text>
+  </g>
+  <g fill="#e9edf3">
+    <circle cx="600" cy="385" r="8"/><circle cx="600" cy="425" r="8"/><circle cx="600" cy="465" r="8"/>
+    <circle cx="600" cy="505" r="8"/><circle cx="600" cy="545" r="8"/><circle cx="600" cy="585" r="8"/>
+  </g>
+  <g class="pin" fill="#fff">
+    <text x="960" y="390">+12V</text><text x="960" y="430">GND</text><text x="960" y="470">5V OUT</text>
+  </g>
+  <g fill="#e9edf3"><circle cx="990" cy="385" r="8"/><circle cx="990" cy="425" r="8"/><circle cx="990" cy="465" r="8"/></g>
+  <text x="795" y="625" text-anchor="middle" class="tiny" fill="#fff">Set 5 V enable jumper according to module design</text>
+  <text x="795" y="653" text-anchor="middle" class="tiny" fill="#fff">Logic GND and power GND must be common</text>
+
+  <!-- motor pair boxes -->
+  <rect x="1120" y="190" width="410" height="180" rx="14" fill="#fff" stroke="#9aa9bf" stroke-width="3"/>
+  <text x="1325" y="225" text-anchor="middle" class="box-title">Left motors (channel A)</text>
+  <g fill="#facc15" stroke="#9a7200" stroke-width="4">
+    <rect x="1160" y="270" width="135" height="58" rx="8"/><rect x="1350" y="270" width="135" height="58" rx="8"/>
+  </g>
+  <text x="1227" y="305" text-anchor="middle" class="small">LEFT FRONT</text><text x="1417" y="305" text-anchor="middle" class="small">LEFT REAR</text>
+  <text x="1325" y="352" text-anchor="middle" class="tiny">OUT1 / OUT2 • parallel pair</text>
+
+  <rect x="1120" y="410" width="410" height="180" rx="14" fill="#fff" stroke="#9aa9bf" stroke-width="3"/>
+  <text x="1325" y="445" text-anchor="middle" class="box-title">Right motors (channel B)</text>
+  <g fill="#facc15" stroke="#9a7200" stroke-width="4">
+    <rect x="1160" y="490" width="135" height="58" rx="8"/><rect x="1350" y="490" width="135" height="58" rx="8"/>
+  </g>
+  <text x="1227" y="525" text-anchor="middle" class="small">RIGHT FRONT</text><text x="1417" y="525" text-anchor="middle" class="small">RIGHT REAR</text>
+  <text x="1325" y="572" text-anchor="middle" class="tiny">OUT3 / OUT4 • parallel pair</text>
+
+  <!-- sensor -->
+  <rect x="1120" y="665" width="410" height="190" rx="14" fill="#087ea4" stroke="#075985" stroke-width="5"/>
+  <circle cx="1245" cy="760" r="49" fill="#dde8ef" stroke="#1f2937" stroke-width="4"/>
+  <circle cx="1405" cy="760" r="49" fill="#dde8ef" stroke="#1f2937" stroke-width="4"/>
+  <circle cx="1245" cy="760" r="28" fill="#26384d"/><circle cx="1405" cy="760" r="28" fill="#26384d"/>
+  <text x="1325" y="705" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">HC-SR04 Ultrasonic</text>
+  <text x="1325" y="833" text-anchor="middle" class="small" fill="#fff">VCC • TRIG • ECHO • GND</text>
+
+  <!-- wires to board and L298N -->
+  <path class="wire-blue" d="M425 205 L535 205 L535 385 L600 385"/>
+  <text x="500" y="194" class="tiny" fill="#1677d2">ENA GPIO25</text>
+  <path class="wire-purple" d="M425 245 L555 245 L555 425 L600 425"/><text x="510" y="235" class="tiny" fill="#7c3aed">IN1 GPIO26</text>
+  <path class="wire-purple" d="M425 285 L565 285 L565 465 L600 465"/><text x="500" y="275" class="tiny" fill="#7c3aed">IN2 GPIO27</text>
+  <path class="wire-purple" d="M425 330 L575 330 L575 505 L600 505"/><text x="500" y="320" class="tiny" fill="#7c3aed">IN3 GPIO33</text>
+  <path class="wire-purple" d="M425 370 L585 370 L585 545 L600 545"/><text x="500" y="360" class="tiny" fill="#7c3aed">IN4 GPIO23</text>
+  <path class="wire-blue" d="M425 410 L595 410 L595 585 L600 585"/><text x="480" y="400" class="tiny" fill="#1677d2">ENB GPIO32</text>
+
+  <!-- board GND -->
+  <path class="wire-black" d="M75 245 L45 245 L45 425 L990 425"/>
+
+  <!-- 5V and motor supply -->
+  <path class="wire-red" d="M990 465 L1050 465 L1050 760 L1120 760"/>
+  <text x="1060" y="450" class="tiny" fill="#dc2626">L298N 5V OUT / 5V rail</text>
+  <rect x="55" y="845" width="300" height="95" rx="12" fill="#fff" stroke="#9aa9bf" stroke-width="3"/>
+  <text x="205" y="875" text-anchor="middle" class="box-title">Motor battery</text>
+  <text x="205" y="904" text-anchor="middle" class="small">Match motor voltage/current</text>
+  <text x="205" y="926" text-anchor="middle" class="tiny">Battery + → L298N +12V • battery − → GND</text>
+  <path class="wire-red" d="M355 865 L990 865 L990 385"/>
+  <path class="wire-black" d="M355 910 L990 910 L990 425"/>
+
+  <!-- sensor wires -->
+  <path class="wire-red" d="M1120 760 L1070 760 L1070 465"/>
+  <path class="wire-orange" d="M1120 790 L1060 790 L1060 445 L425 445"/>
+  <text x="780" y="438" class="tiny" fill="#f97316">TRIG GPIO17</text>
+  <path class="wire-purple" d="M1120 817 L1045 817 L1045 485 L425 485"/>
+  <text x="775" y="478" class="tiny" fill="#7c3aed">ECHO GPIO18 → divider → ESP32</text>
+
+  <!-- divider -->
+  <rect x="870" y="470" width="150" height="76" rx="8" fill="#fff" stroke="#8b5cf6" stroke-width="3"/>
+  <text x="945" y="497" text-anchor="middle" class="small" font-weight="700">ECHO divider</text>
+  <text x="945" y="520" text-anchor="middle" class="tiny">1 kΩ + 2 kΩ</text>
+  <text x="945" y="539" text-anchor="middle" class="tiny">5V → ESP32 3.3V signal</text>
+
+  <!-- Motor output connections -->
+  <path class="wire-black" d="M990 385 L1120 385"/>
+  <path class="wire-orange" d="M990 585 L1095 585 L1095 299 L1160 299"/>
+  <path class="wire-orange" d="M990 545 L1085 545 L1085 319 L1350 319"/>
+  <path class="wire-blue" d="M990 505 L1075 505 L1075 519 L1160 519"/>
+  <path class="wire-blue" d="M990 465 L1065 465 L1065 539 L1350 539"/>
+
+  <!-- legend -->
+  <rect x="55" y="955" width="1490" height="35" rx="8" fill="#fff" stroke="#d1d5db"/>
+  <text x="70" y="978" class="tiny">Signal: blue/purple • Motor supply: red • Ground: black • Ultrasonic trigger: orange • ECHO: purple through divider</text>
+  <text x="1490" y="978" text-anchor="end" class="tiny" font-weight="700" fill="#dc2626">Do not power motors from ESP32 5V/3.3V pins</text>
+</svg>
